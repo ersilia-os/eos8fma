@@ -1,0 +1,27 @@
+{
+  "eos_id": "eos8fma",
+  "slug": "stoned-sampler",
+  "task": "Sampling",
+  "subtask": "Generation",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "none",
+      "status": "none",
+      "dataset_role": "none",
+      "reason_code": "rules",
+      "reason": "STONED makes random changes to the SELFIES string of the input and keeps similar molecules; nothing fitted and no reference library.",
+      "evidence": "model/framework/code/sampler.py: exmol.run_stoned; Dockerfile pins exmol 3.0.3 and selfies 2.2.0; model/checkpoints holds no model files",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
